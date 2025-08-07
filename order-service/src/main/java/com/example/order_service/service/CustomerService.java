@@ -1,7 +1,7 @@
 package com.example.order_service.service;
 
-import com.example.order_service.dto.CustomerRequestDTO;
-import com.example.order_service.dto.CustomerResponseDTO;
+import com.example.order_service.dto.customer.CustomerRequestDTO;
+import com.example.order_service.dto.customer.CustomerResponseDTO;
 import com.example.order_service.model.Customer;
 import com.example.order_service.repository.CustomerRepository;
 import jakarta.validation.Valid;

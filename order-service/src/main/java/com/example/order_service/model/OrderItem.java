@@ -9,7 +9,7 @@ import java.math.BigDecimal;
 import java.util.UUID;
 
 @Entity
-@Table(name = "order_itens")
+@Table(name = "order_items")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -23,6 +23,9 @@ public class OrderItem {
 
     @Column(precision = 19, scale = 2, nullable = false)
     private BigDecimal unit_price;
+
+    @Column(precision = 19, scale = 2, nullable = false)
+    private BigDecimal subtotal;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "order_id", nullable = false)
