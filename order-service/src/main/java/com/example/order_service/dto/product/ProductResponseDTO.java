@@ -14,8 +14,6 @@ public class ProductResponseDTO {
 
     private String name;
 
-    private String sku;
-
     private BigDecimal price;
 
     private int stock;

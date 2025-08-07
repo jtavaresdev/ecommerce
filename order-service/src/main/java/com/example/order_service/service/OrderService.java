@@ -38,7 +38,7 @@ public class OrderService {
                                         OrderRequestDTO orderRequest,
                                         List<OrderItemRequestDTO> orderItems){
 
-        if (orderItems.isEmpty() || orderItems == null){
+        if (orderItems.isEmpty()){
             throw new IllegalArgumentException("A lista nao pdoe ser vazia");
         }
         Order order = new Order();

@@ -10,6 +10,8 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.bind.annotation.RequestBody;
 
+import java.util.List;
+
 @Service
 public class ProductService {
 
@@ -21,7 +23,6 @@ public class ProductService {
 
         Product product = new Product();
         product.setName(request.getName());
-        product.setSku(request.getSku());
         product.setPrice(request.getPrice());
         product.setStock(request.getStock());
 
@@ -30,9 +31,12 @@ public class ProductService {
         return new ProductResponseDTO(
                 product.getId(),
                 product.getName(),
-                product.getSku(),
                 product.getPrice(),
                 product.getStock()
         );
+    }
+
+    public List<Product> findAll(){
+        return productRepository.findAll();
     }
 }

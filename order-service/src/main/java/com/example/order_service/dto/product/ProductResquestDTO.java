@@ -13,8 +13,6 @@ public class ProductResquestDTO {
 
     @NotNull
     private String name;
-    @NotNull
-    private String sku;
 
     @NotBlank
     private BigDecimal price;

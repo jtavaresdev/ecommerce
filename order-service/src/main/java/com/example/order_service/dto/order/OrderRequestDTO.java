@@ -13,7 +13,5 @@ public class OrderRequestDTO {
     @NotNull
     @NotBlank
     private UUID customerID;
-    @NotNull
-    @NotBlank
-    private List<OrderItemRequestDTO> items;
+
 }

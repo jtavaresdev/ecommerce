@@ -19,7 +19,12 @@ public class OrderController {
     @Autowired
     private OrderService orderService;
 
-    public OrderResponseDTO createOrder(@Valid @RequestBody OrderRequestDTO orderRequest, List<OrderItemRequestDTO> orderItems){}
+    public OrderResponseDTO createOrder(@Valid @RequestBody
+                                        OrderRequestDTO orderRequest,
+                                        List<OrderItemRequestDTO> orderItems){
+
+        return orderService.createOrder(orderRequest, orderItems);
+    }
 
 
 }

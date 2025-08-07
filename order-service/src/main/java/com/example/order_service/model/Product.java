@@ -22,8 +22,6 @@ public class Product {
     @Column(nullable = false)
     private String name;
 
-    @Column(nullable = false)
-    private String sku;
 
     @Column(precision = 19, scale = 2)
     private BigDecimal price;
